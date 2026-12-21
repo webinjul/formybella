@@ -1,0 +1,475 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1b1224">
+    <title>you, always.</title>
+    <link rel="icon" type="image/jpeg"
+    href="https://static.vecteezy.com/system/resources/thumbnails/036/311/804/small/the-pink-heart-free-form-free-png.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <canvas id="starCanvas"></canvas>
+    <div class="nebula"></div>
+    <div class="petals" id="petals"></div>
+
+    <section class="screen active" id="opening">
+        <div class="opening-content">
+            <div class="main-star">✧</div>
+
+            <p class="eyebrow">A LITTLE SOMETHING FOR YOU</p>
+
+            <h1>
+                for <span>Bella</span>,<br>
+                my favorite universe.
+            </h1>
+
+            <p class="subtitle">
+                somewhere among all the stars,<br>
+                there's a little world made just for you.
+            </p>
+
+            <button class="outline-button" onclick="goTo('welcome')">
+                enter our universe <span>♡</span>
+            </button>
+
+            <p class="tiny-note">MADE WITH LOVE, JUST FOR YOU</p>
+        </div>
+    </section>
+
+    <section class="screen" id="welcome">
+        <div class="screen-content">
+            <div class="main-star">✧</div>
+
+            <p class="eyebrow">YOU MADE IT</p>
+
+            <h1>
+                welcome to<br>
+                our little universe, darling.
+            </h1>
+
+            <p class="subtitle">
+                every little star here holds<br>
+                a piece of our story.
+            </p>
+
+            <button class="outline-button" onclick="goTo('galaxy')">
+                discover our story ↓
+            </button>
+        </div>
+    </section>
+
+    <section class="screen" id="galaxy">
+        <div class="screen-content galaxy-content">
+
+            <p class="eyebrow">A UNIVERSE MADE FOR TWO</p>
+            <h1>our little galaxy.</h1>
+
+            <p class="subtitle">
+                every star has a little something waiting for you.
+            </p>
+
+            <div class="galaxy-map">
+
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+
+                <div class="galaxy-center">
+                    <span>♡</span>
+                    <small>YOU + ME</small>
+                </div>
+
+                <button class="planet planet-one" onclick="goTo('memories')">
+                    <span>✧</span>
+                    <small>our memories</small>
+                </button>
+
+                <button class="planet planet-two" onclick="goTo('reasons')">
+                    <span>♡</span>
+                    <small>little reasons</small>
+                </button>
+
+                <button class="planet planet-three" onclick="goTo('letter')">
+                    <span>✉</span>
+                    <small>a letter</small>
+                </button>
+
+                <button class="planet planet-four" onclick="goTo('garden')">
+                    <span>❀</span>
+                    <small>forever in bloom</small>
+                </button>
+
+            </div>
+
+            <p class="tiny-note">
+                TAKE YOUR TIME. THIS LITTLE WORLD IS YOURS.
+            </p>
+
+        </div>
+    </section>
+
+    <section class="screen scroll-screen" id="memories">
+        <div class="page-content">
+
+            <button class="back-button" onclick="goTo('galaxy')">
+                ← back to our galaxy
+            </button>
+
+            <p class="eyebrow">CHAPTER ONE</p>
+
+            <h1>little pieces of us.</h1>
+
+            <p class="subtitle">
+                a collection of moments I wish I could keep forever.
+            </p>
+
+            <div class="memory-grid">
+
+                <article class="memory-card">
+                    <div class="photo-frame">
+                        <img src="photo1.jpg.jpg" alt="Our first memory">
+                        <div class="photo-placeholder">
+                            <span>✧</span>
+                            <small>YOUR PHOTO HERE</small>
+                        </div>
+                    </div>
+                    <h3>the beginning</h3>
+                    <p>one little moment that became something special.</p>
+                </article>
+
+                <article class="memory-card">
+                    <div class="photo-frame">
+                        <img src="photo2.jpg.jpg" alt="a favorite memory">
+                        <div class="photo-placeholder">
+                            <span>♡</span>
+                            <small>YOUR PHOTO HERE</small>
+                        </div>
+                    </div>
+                    <h3>just us</h3>
+                    <p>enjoying our own world together.</p>
+                </article>
+
+                <article class="memory-card">
+                    <div class="photo-frame">
+                        <img src="photo3.jpg.jpg" alt="A special moment">
+                        <div class="photo-placeholder">
+                            <span>❀</span>
+                            <small>YOUR PHOTO HERE</small>
+                        </div>
+                    </div>
+                    <h3>just us</h3>
+                    <p>nothing extraordinary. just a moment worth keeping.</p>
+                </article>
+
+                <article class="memory-card">
+                    <div class="photo-frame">
+                        <img src="photo4.jpg.jpg" alt="Another memory">
+                        <div class="photo-placeholder">
+                            <span>✦</span>
+                            <small>YOUR PHOTO HERE</small>
+                        </div>
+                    </div>
+                    <h3>and many more</h3>
+                    <p>there are still so many memories waiting to happen.</p>
+                </article>
+
+            </div>
+
+            <button class="outline-button" onclick="goTo('galaxy')">
+                back to the stars
+            </button>
+
+        </div>
+    </section>
+
+    <section class="screen scroll-screen" id="reasons">
+
+        <div class="page-content reasons-content">
+
+            <button class="back-button" onclick="goTo('galaxy')">
+                ← back to our galaxy
+            </button>
+
+            <p class="eyebrow">CHAPTER TWO</p>
+
+            <h1>a thousand little reasons.</h1>
+
+            <p class="subtitle">
+                22 little reasons, among a thousand others,
+                why my universe will always find its way to you.
+            </p>
+
+            <div class="reason-container">
+
+                <div class="reason-card">
+                    <span>01</span>
+                    <p>the way you make even my most ordinary days feel special.</p>
+                </div>
+
+                <div class="reason-card">
+                    <span>02</span>
+                    <p>because you make me happy without even trying.</p>
+                </div>
+
+                <div class="reason-card">
+                    <span>03</span>
+                    <p>the way you make me feel loved, even through the smallest gestures.</p>
+                </div>
+
+                <div class="reason-card">
+                    <span>04</span>
+                    <p>because I can be myself whenever I'm with you.</p>
+                </div>
+
+                <div class="reason-card">
+                    <span>05</span>
+                    <p>the little things you do that you probably don't even realize I notice.</p>
+                </div>
+
+                <div class="reason-card">
+                    <span>06</span>
+                    <p>because talking to you never feels like a waste of time.</p>
+                </div>
+
+                <div class="reason-card">
+                    <span>07</span>
+                    <p>the way you make me look forward to another day.</p>
+                </div>
+
+                <div class="reason-card">
+                    <span>08</span>
+                    <p>because you give me something beautiful to look forward to.</p>
+                </div>
+
+                <div class="reason-card">
+                    <span>09</span>
+                    <p>the way you make me feel that I'm not alone in this world.</p>
+                </div>
+
+                <div class="reason-card">
+                    <span>10</span>
+                    <p>because I get to witness the person you're becoming.</p>
+                </div>
+
+                <div class="reason-card">
+                    <span>11</span>
+                    <p>your patience, especially during moments when things aren't easy.</p>
+                </div>
+
+                <div class="reason-card">
+                    <span>12</span>
+                    <p>because you make distance, time, and difficult days feel worth enduring.</p>
+                </div>
+
+                <div class="reason-card">
+                    <span>13</span>
+                    <p>the way you make me smile just by being yourself.</p>
+                </div>
+
+                <div class="reason-card">
+                    <span>14</span>
+                    <p>because I get to share my thoughts, stories, and little moments with you.</p>
+                </div>
+
+                <div class="reason-card">
+                    <span>15</span>
+                    <p>the memories we've made and the ones we haven't experienced yet.</p>
+                </div>
+
+                <div class="reason-card">
+                    <span>16</span>
+                    <p>because you remind me that love is also about understanding and choosing each other.</p>
+                </div>
+
+                <div class="reason-card">
+                    <span>17</span>
+                    <p>the way you make me feel appreciated.</p>
+                </div>
+
+                <div class="reason-card">
+                    <span>18</span>
+                    <p>because I see a future filled with beautiful possibilities whenever I think of us.</p>
+                </div>
+
+                <div class="reason-card">
+                    <span>19</span>
+                    <p>because even on days when I don't have the right words, I still know how much you mean to me.</p>
+                </div>
+
+                <div class="reason-card">
+                    <span>20</span>
+                    <p>because there's nobody else I'd rather share my little universe with.</p>
+                </div>
+
+                <div class="reason-card">
+                    <span>21</span>
+                    <p>because through everything, you're still the person I want to choose.</p>
+                </div>
+
+                <div class="reason-card">
+                    <span>22</span>
+                    <p>because you're you, Bella. and that's already more than enough reason for me to love you.</p>
+                </div>
+
+            </div>
+
+            <button class="outline-button" onclick="goTo('galaxy')">
+                back to the stars
+            </button>
+
+        </div>
+
+    </section>
+
+    <section class="screen scroll-screen" id="letter">
+
+        <div class="page-content letter-content">
+
+            <button class="back-button" onclick="goTo('galaxy')">
+                ← back to our galaxy
+            </button>
+
+            <p class="eyebrow">CHAPTER THREE</p>
+
+            <h1>a little letter for you.</h1>
+
+            <p class="subtitle">
+                some things deserve more than just a simple greeting.
+            </p>
+
+            <div class="envelope" id="envelope">
+
+                <div class="envelope-icon">✉</div>
+
+                <p>A LETTER FOR MY BEBU</p>
+
+                <button class="outline-button" id="openLetter">
+                    open your letter ♡
+                </button>
+
+            </div>
+
+            <div class="letter-paper hidden" id="letterPaper">
+
+                <p class="letter-date">DECEMBER 22, 2026</p>
+
+                <h2>dear my Bella,</h2>
+
+                <p>
+                    happy 22nd of the month, baby!
+                </p>
+
+                <p>
+                    this is just a simple gift for a princess like you.
+                    a little universe made for you, something that you
+                    could explore and keep as a little reminder of us.
+                </p>
+
+                <p>
+                    love, thank you for all the patience and for
+                    giving me memories that we will always treasure.
+                    sure na ako sa 'yo, I know we both do. and I hope that
+                    we will continue to grow together and love each other
+                    more and more, as we continue to explore this little
+                    universe of ours.
+                </p>
+
+                <p>
+                    I do not see my life without you in it.
+                    I cannot imagine a future without you,
+                    Jazmine Ysabella Ecleo-Odones, by my side.
+                    ikaw lang mamahalin ko, at ikaw lang ang gusto kong
+                    makasama, sa lahat ng panahon.
+                    ikaw lang pipiliin ko sa panghabangbuhay.
+                    ikaw lang, ikaw, ikaw, ikaw.
+                </p>
+
+                <p>
+                    mahal na mahal kita, bella. and I cannot wait
+                    to see what the future holds for us.
+                    there are so many beautiful ones still waiting for us.
+                </p>
+
+                <p class="letter-ending">
+                    with love, always. ♡
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="screen scroll-screen" id="garden">
+
+        <div class="page-content garden-content">
+
+            <button class="back-button" onclick="goTo('galaxy')">
+                ← back to our galaxy
+            </button>
+
+            <p class="eyebrow">THE FINAL CHAPTER</p>
+
+            <h1>forever in bloom.</h1>
+
+            <p class="subtitle">
+                some beautiful things deserve to keep growing.
+            </p>
+
+            <div class="flower-garden" id="flowerGarden">
+
+                <div class="flower flower-one">✿</div>
+                <div class="flower flower-two">✿</div>
+                <div class="flower flower-three">❀</div>
+                <div class="flower flower-four">✿</div>
+                <div class="flower flower-five">❀</div>
+
+                <div class="garden-glow"></div>
+
+            </div>
+
+            <button class="outline-button" id="bloomButton">
+                make the flowers bloom ♡
+            </button>
+
+            <div class="final-message hidden" id="finalMessage">
+
+                <span class="final-heart">♡</span>
+
+                <p class="eyebrow">HAPPY 22ND OF THE MONTH, BUB</p>
+
+                <h2>
+                    in this universe<br>
+                    and every other one,<br>
+                    I'm glad our paths met.
+                </h2>
+
+                <p class="subtitle">
+                    here's to us, to today,<br>
+                    and to all the little tomorrows.
+                </p>
+
+                <p class="final-signature">
+                    A LITTLE UNIVERSE OF US ♡
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
